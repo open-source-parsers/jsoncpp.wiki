@@ -89,7 +89,7 @@ Related links
 
 Old project links
 -----------------
-* https://sourceforge.net/projects/jsoncpp/
+* https://sourceforge.net/projects/jsoncpp/ (aka 'json-cpp')
 * http://jsoncpp.sourceforge.net
 * http://sourceforge.net/projects/jsoncpp/files/
 * http://jsoncpp.svn.sourceforge.net/svnroot/jsoncpp/trunk/
