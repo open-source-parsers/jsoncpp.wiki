@@ -11,7 +11,7 @@ set locale(LC_NUMERIC, "POSIX")
 ```
 Json::Reader reader(Json::Features::strictMode());
 ```
-See e.g. issue #39 
+See e.g. [https://github.com/open-source-parsers/jsoncpp/issues/39 issue #39].
 
 = Project =
 == Where are the API docs? ==
