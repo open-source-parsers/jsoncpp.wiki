@@ -1,4 +1,7 @@
 = General =
+== I have an old compiler/platform. Do I need C++11? ==
+'''We are switching to C++11 only'''. But our old code still works on old compilers. See the <tt>pre-C++11</tt> branch, which will be in light-maintenance-only mode.
+
 == How do I write into array values? ==
 https://sourceforge.net/p/jsoncpp/discussion/483465/thread/24cb7c88/
 == How do I fix the locale, for skipping commas in numbers? ==
