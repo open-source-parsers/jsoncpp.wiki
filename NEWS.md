@@ -2,7 +2,15 @@ Latest
 ------
 **Now in GitHub**!
 
-Last Sourceforce updates
+1.1.0
+-----
+Improved round-trip robustness, namely for doubles. Unfortunately, this can break existing round-trip tests, but those tests were more unlikely to exist because of this bug. (See [pull #109](https://github.com/open-source-parsers/jsoncpp/pull/109) for interesting stackoverflow links.)
+
+1.0.0
+-----
+With this release, we no longer guarantee pre-C++11 compatibility, though it might still work for some time. If you require something older, try `0.7.*`.
+
+Last Sourceforge updates
 ------------------------
  *  Updated the type system's behavior, in order to better support backwards
     compatibility with code that was written before 64-bit integer support was
