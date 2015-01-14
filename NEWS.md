@@ -1,6 +1,12 @@
 Latest
 ------
-**Now in GitHub**!
+
+MinGW build
+-----------
+**jsoncpp** is now a pre-compiled package in a MinGW release.
+* https://github.com/Alexpux/MINGW-packages/pull/422
+* https://github.com/Alexpux/MINGW-packages
+* http://www.mingw.org/
 
 1.1.0
 -----
@@ -61,6 +67,9 @@ Last Sourceforge updates
   - Patch #16: Missing field copy in Json::Value::iterator causing infinite 
     loop when using experimental internal map (#define JSON_VALUE_USE_INTERNAL_MAP)
 	(contributed by Ming-Lin Kao).
+
+**Now in GitHub**!
+------------------
 
 New in JsonCpp 0.6.0:
 ---------------------
