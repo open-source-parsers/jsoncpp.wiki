@@ -3,6 +3,8 @@ Latest
 
 1.3.0
 -----
+(Note: **Travis CI does not have g++-4.7, required for `-std=c++11`, so this has been reverted**!)
+
 We now require C++11!
 
 Also, we have changed how `removeMember()` should be called. The old calls are deprecated.
