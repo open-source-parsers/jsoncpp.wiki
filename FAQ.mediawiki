@@ -30,6 +30,10 @@ Almost. We plan to be.
 * https://sourceforge.net/p/jsoncpp/discussion/
 * https://sourceforge.net/p/jsoncpp/_list/tickets
 
+= Windows =
+== error: ambiguous overload for `operator[]` in `Json::Value`
+[Sorry](http://stackoverflow.com/questions/18901781/jsoncpp-ambiguous-overload-only-in-windows).
+
 = MediaWiki =
 == Why are you using media wiki here? ==
 Because it provides a nice TOC for all the questions.
