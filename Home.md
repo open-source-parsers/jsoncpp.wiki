@@ -112,8 +112,6 @@ What's New?
 -----------
 The description of latest changes can be found in [`NEWS.txt`](https://github.com/open-source-parsers/jsoncpp/blob/master/NEWS.txt) in the top-directory of the project.
 
-**TODO**: Move to wiki.
-
 Related links
 -------------
 * [JSON](http://www.json.org/) Specification and alternate language implementations.
