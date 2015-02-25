@@ -10,3 +10,8 @@ Others
 ------
 * Debian ships with jsoncpp.
 * [Cinder](https://github.com/cinder/Cinder) includes jsoncpp.
+
+Comparisons
+-----------
+* https://blog.thousandeyes.com/efficiency-comparison-c-json-libraries/
+  * JsonCpp is not built for efficiency, but it does pretty well.
