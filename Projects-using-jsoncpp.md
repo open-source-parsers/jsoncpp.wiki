@@ -8,8 +8,9 @@ MinGW build
 
 Others
 ------
-* Debian ships with jsoncpp.
-* [Cinder](https://github.com/cinder/Cinder) includes jsoncpp.
+* Debian ships with **jsoncpp**.
+* [Cinder](https://github.com/cinder/Cinder) includes **jsoncpp**.
+* [HackerRank](https://hackerrank.com) makes **jsoncpp** available in its [C++ environment](https://www.hackerrank.com/environment).
 
 Comparisons
 -----------
