@@ -41,7 +41,7 @@ Almost. We plan to be.
 Sorry.  [http://stackoverflow.com/questions/18901781/jsoncpp-ambiguous-overload-only-in-windows See discussion].
 
 = Other platforms =
-== How do I cross-compile for ARM?
+== How do I cross-compile for ARM? ==
 Try [this](https://github.com/open-source-parsers/jsoncpp/issues/243).
 
 = MediaWiki =
