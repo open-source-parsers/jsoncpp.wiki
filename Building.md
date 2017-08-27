@@ -69,7 +69,7 @@ Conan requires Python for running, and can be installed using pip:
 
     pip install conan
 
- Detailed instructions can be found on [conan docs](http://docs.conan.io/en/latest/).
+Detailed instructions can be found on [conan docs](http://docs.conan.io/en/latest/).
 
 For build jsoncpp with conan, you need to create a [conanfile.txt](http://docs.conan.io/en/latest/reference/conanfile_txt.html) or a [conanfile.py](http://docs.conan.io/en/latest/reference/conanfile.html). The first is simpler, but the second is more flexible.
 
@@ -96,3 +96,6 @@ This will try to download the appropriate package for your settings (OS, compile
 If you need, you can customize the jsoncpp recipe. Just clone/fork [it from github](https://github.com/theirix/conan-jsoncpp/).
 
 See [integrations instructions](http://docs.conan.io/en/latest/integrations.html) for how to use your build system with conan.
+
+### Building and testing with scons
+No longer supported. But you might be able to recover it at commit at https://github.com/open-source-parsers/jsoncpp/commit/6d31cec7cf44dd7e14263f0ffbc888abf515d3dc .
