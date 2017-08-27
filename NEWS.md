@@ -173,3 +173,5 @@ New in JsonCpp 0.6.0:
     MIT license, or public domain if desired and recognized in your jurisdiction.
     Thanks to Stephan G. Beal [http://wanderinghorse.net/home/stephan/]) who
 	helped figuring out the solution to the public domain issue.
+
+* See also `NEWS.txt` (no longer available, except in git history).
