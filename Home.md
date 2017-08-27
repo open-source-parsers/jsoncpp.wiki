@@ -117,9 +117,9 @@ For other build systems, see [[Building]].
 
 What's New?
 -----------
-The description of latest changes can be found in [`NEWS.txt`](https://github.com/open-source-parsers/jsoncpp/blob/master/NEWS.txt) in the top-directory of the project.
+See the [*release notes*](https://github.com/open-source-parsers/jsoncpp/releases).
 
-Also see the [*release notes*](https://github.com/open-source-parsers/jsoncpp/releases).
+Older news can be found in [[News]].
 
 Related links
 -------------
