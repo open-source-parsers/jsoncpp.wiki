@@ -111,7 +111,9 @@ Comments used to be supported in JSON but where removed for portability (C-like 
 
 Build instructions
 ------------------
-The build instructions are located in the file [`README.md`](https://github.com/open-source-parsers/jsoncpp/blob/master/README.md) in the top-directory of the project.
+Current build instructions are located in the file [`README.md`](https://github.com/open-source-parsers/jsoncpp/blob/master/README.md) in the top-directory of the project.
+
+For other build systems, see [[Building]].
 
 What's New?
 -----------
