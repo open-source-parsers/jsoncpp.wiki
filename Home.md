@@ -46,7 +46,7 @@ Features of *jsoncpp*
 Code example
 ------------
 ```cpp
-#include <json/value.h>
+#include <json/json.h>
 
 Json::Value root;   // starts as "null"; will contain the root value after parsing
 std::cin >> root;
