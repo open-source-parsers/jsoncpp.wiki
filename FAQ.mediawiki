@@ -16,8 +16,13 @@ Json::Reader reader(Json::Features::strictMode());
 ```
 See e.g. [https://github.com/open-source-parsers/jsoncpp/issues/39 issue #39].
 
+(With more recent code, set strictmode in settings.)
+
 == Why has the formatting changed to write a single value per line? ==
 You need *commentStyle* `"None"`. See [https://github.com/open-source-parsers/jsoncpp/issues/181 issue #181].
+
+== How do I get rid of newlinews? ==
+If you set indentation to `""`, then newlines are also omitted.
 
 == How can I query a webpage that returns JSON and parse the results? ==
 [https://gist.github.com/connormanning/41efa6075515019e499c Here] is a code sample using [http://curl.haxx.se/libcurl/ libcurl] for HTTP functionality.
