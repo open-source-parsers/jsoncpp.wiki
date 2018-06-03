@@ -24,6 +24,10 @@ You need *commentStyle* `"None"`. See [https://github.com/open-source-parsers/js
 == How do I get rid of newlinews? ==
 If you set indentation to `""`, then newlines are also omitted.
 
+== How can I walk through the keys and compare values? ==
+* https://github.com/BillyDonahue/jsoncpp_issue_762/blob/master/verify.cpp
+* https://github.com/open-source-parsers/jsoncpp/issues/762
+
 == How can I query a webpage that returns JSON and parse the results? ==
 [https://gist.github.com/connormanning/41efa6075515019e499c Here] is a code sample using [http://curl.haxx.se/libcurl/ libcurl] for HTTP functionality.
 
