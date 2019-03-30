@@ -61,6 +61,22 @@ By default CMake hides compilation commands. This can be modified by specifying
 
 When building the solution file on Visual Studio, it would try to run the tests. In this case, or when running the tests from the command line, if you build a DLL of jsoncpp, then it must be installed, or at least copied into the output directory holding jsontestrunner_exe.exe
 
+#### Another approach for Cmake
+* https://github.com/open-source-parsers/jsoncpp/issues/455#issuecomment-477307969
+
+The `jsoncppConfig.cmake` defines property `INTERFACE_INCLUDE_DIRECTORIES` for targets `jsoncpp_lib` and `jsoncpp_lib_static`.
+
+You need to query the target property and set it manually:
+```cmake
+get_target_property(JSON_INC_PATH jsoncpp_lib INTERFACE_INCLUDE_DIRECTORIES)
+include_directories(${JSON_INC_PATH})
+```
+
+Linking is done via:
+```cmake
+target_link_libraries(${PROJECT_NAME} jsoncpp_lib)
+```
+
 ### Building and testing with Conan
 (This works, but it currently uses `cmake`, which is deprecated.)
 
