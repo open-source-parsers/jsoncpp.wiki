@@ -84,44 +84,10 @@ Linking is done via:
 target_link_libraries(${PROJECT_NAME} jsoncpp_lib)
 ```
 
-### Building and testing with Conan
-(This works, but it currently uses `cmake`, which is deprecated.)
+### Building and testing with package managers
+Instructions for using package managers like Conan and vcpkg can be found in the [Integration section of the README](https://github.com/open-source-parsers/jsoncpp#integration).
 
-[Conan](https://www.conan.io/#/) is an open source package manager intended for C/C++ projects.
-It is cross platform and build system agnostic.
-
-Conan requires Python for running, and can be installed using pip:
-
-    pip install conan
-
-Detailed instructions can be found on [conan docs](http://docs.conan.io/en/latest/).
-
-For build jsoncpp with conan, you need to create a [conanfile.txt](http://docs.conan.io/en/latest/reference/conanfile_txt.html) or a [conanfile.py](http://docs.conan.io/en/latest/reference/conanfile.html). The first is simpler, but the second is more flexible.
-
-This is a sample conanfile.txt:
-
-```
-[requires]
-jsoncpp/1.8.0@theirix/ci
-
-[generators]
-cmake
-```
-
-**Note**: cmake is not required, you can use other [integrations](http://docs.conan.io/en/latest/integrations.html). Or you can set the appropriate environment variables, using [virtualenv generators](http://docs.conan.io/en/latest/mastering/virtualenv.html).
-
-Then run the following command from the conanfile directory:
-
-    conan install --build missing
-
-This will try to download the appropriate package for your settings (OS, compiler, architecture) from the [recipe packages](https://www.conan.io/source/jsoncpp/1.8.0/theirix/ci). If it is not found, the package will be built.
-
-**Note**: you do not need to install cmake to build jsoncpp using conan, because the recipe will download it automatically.
-
-If you need, you can customize the jsoncpp recipe. Just clone/fork [it from github](https://github.com/theirix/conan-jsoncpp/).
-
-See [integrations instructions](http://docs.conan.io/en/latest/integrations.html) for how to use your build system with conan.
-
+Please note that package manager ports are community-maintained. If you encounter issues (such as compiler detection errors or missing configurations), please report them to their respective repositories.
 ### Building and testing with scons
 No longer supported. But you might be able to recover it at commit at https://github.com/open-source-parsers/jsoncpp/commit/6d31cec7cf44dd7e14263f0ffbc888abf515d3dc .
 
