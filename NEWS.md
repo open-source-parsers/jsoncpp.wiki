@@ -1,6 +1,8 @@
-## Latest
+# Legacy News (Up to 1.4.0)
 
-*(For detailed release notes, see the [*Releases* page](https://github.com/open-source-parsers/jsoncpp/releases).)*
+*This page contains historical release notes for JsonCpp up to version 1.4.0. For the most up-to-date release notes and information on newer versions, please visit the [official GitHub Releases page](https://github.com/open-source-parsers/jsoncpp/releases).*
+
+---
 
 ### [1.4.0](https://github.com/open-source-parsers/jsoncpp/releases/tag/1.4.0)
 
