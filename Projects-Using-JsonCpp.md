@@ -1,5 +1,3 @@
-# Projects Using JsonCpp
-
 ## Package Managers & Distributions
 
 **jsoncpp** is available in many package managers and distributions:

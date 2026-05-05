@@ -1,5 +1,3 @@
-# Amalgamated Source
-
 JsonCpp provides a script to generate an amalgamated source and header file. This is useful for projects that want to include JsonCpp without adding it as a full dependency or build system integration.
 
 ## Generating Amalgamated Files

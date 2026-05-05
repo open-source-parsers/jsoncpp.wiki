@@ -1,5 +1,3 @@
-# Roadmap
-
 JsonCpp is a mature project currently in **maintenance mode**. Our primary focus is on stability, security, and long-term reliability rather than new features or performance optimizations.
 
 ## Current Priorities

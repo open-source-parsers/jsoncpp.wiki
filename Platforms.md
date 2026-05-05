@@ -1,5 +1,3 @@
-# Platforms
-
 ## Wide Support
 
 We use **CMake** and **Meson**, so a wide variety of platforms are supported. We expect the following to work correctly:

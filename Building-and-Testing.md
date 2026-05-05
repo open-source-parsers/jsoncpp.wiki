@@ -1,5 +1,3 @@
-# Building and Testing
-
 ## Meson and Ninja
 
 Thanks to David Seifert (@SoapGentoo), the maintainers now use [Meson](http://mesonbuild.com/) and [Ninja](https://ninja-build.org/) to build for debugging, as well as for continuous integration (see [`meson.yml`](../blob/master/.github/workflows/meson.yml)). Other systems may work, but minor things like version strings might break.

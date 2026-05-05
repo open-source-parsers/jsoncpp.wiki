@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-
 ## General
 
 ### I have an old compiler/platform. Do I need C++11?

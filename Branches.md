@@ -1,5 +1,3 @@
-# Branches
-
 The following branches are maintained in the JsonCpp repository:
 
 * **`master`**:

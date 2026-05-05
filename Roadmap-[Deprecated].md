@@ -1,5 +1,3 @@
-# Roadmap [Deprecated]
-
 *This roadmap is preserved for historical context and contains goals that have largely been addressed or superseded.*
 
 ## Adding a strict mode to reader/parser
