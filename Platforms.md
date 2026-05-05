@@ -1,33 +1,31 @@
-# Wide support
-We use **cmake**, so a wide-variety of platforms *might* be supported. We expect the following to work fine:
+# Platforms
 
-- **linux**, 32- and 64-bit varieties, using both **gcc** and **clang**, several versions
-- **Windows**, 32- and 64-bit, under Visual Studio, several versions, including 2013
-- **Mac OSX**, using both **gcc** and **clang**
+## Wide Support
 
-If you find a problem with a specific machine or compiler, please submit a GitHub issue.
+We use **CMake** and **Meson**, so a wide variety of platforms are supported. We expect the following to work correctly:
 
-## C++ version
-Different branches of our code expect different versions of C++. Travis/Appveyor simply runs the latest C++ compiler possible, and our own `#ifdef` macros handle the differences. The `master` branch expects **C++11**. The `0.y.z` branch can use something earlier than even C++0x; for the benefit of Android, it does not even require C++11 *libraries*. (Hopefully we can relax that constraint someday.)
+*   **Linux**: 32-bit and 64-bit varieties, using both **gcc** and **clang**.
+*   **Windows**: 32-bit and 64-bit, under Visual Studio (MSVC).
+*   **macOS**: Using both **clang** and **gcc**.
 
-# Continuous Integration (building and testing)
-## Travis CI
-We run builds and tests in Travis for
-- **linux**
-- Mac **osx** ([*coming soon*!](https://github.com/open-source-parsers/jsoncpp/pull/250))
+If you find a problem with a specific machine or compiler, please submit a [GitHub issue](https://github.com/open-source-parsers/jsoncpp/issues).
 
-For *each* os, we try both:
-- **gcc**
-- **clang**
+## C++ Version
 
-See [Travis docs](http://docs.travis-ci.com/user/ci-environment/) for exact versions. See `.travis.yml` for details of our build matrix.
+Different branches of our code expect different versions of C++. Our CI pipelines run the latest possible compilers, and we use `#ifdef` macros to handle differences.
 
-## Appveyor
-We run builds and tests in appveyor for
-- Windows 32-bit
-- Windows 64-bit
+*   **`master` branch**: Expects **C++11**.
+*   **`0.y.z` branch**: Maintained for pre-C++11 compatibility (e.g., legacy Android toolchains). It does not require C++11 libraries.
 
-See [Appveyor docs](http://www.appveyor.com/docs/installed-software) for exact versions. It currently uses VisualStudio 2013, but we are told that [VS 2012 works fine](https://github.com/open-source-parsers/jsoncpp/issues/246) too.
+# Continuous Integration
 
-## Others
-Lots of older compilers and other platform variants might work too. If you find something broken, please let us know.
+We use **GitHub Actions** for our continuous integration, running builds and tests on every commit and pull request.
+
+### Build Matrix
+
+We target a broad matrix of environments:
+*   **Linux**: Ubuntu-latest with multiple versions of GCC and Clang.
+*   **macOS**: Latest macOS runners with Apple Clang.
+*   **Windows**: Latest Windows runners with MSVC.
+
+For the exact current matrix, please refer to the workflow files in the [`.github/workflows`](https://github.com/open-source-parsers/jsoncpp/tree/master/.github/workflows) directory of the main repository.
