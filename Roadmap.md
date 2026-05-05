@@ -10,7 +10,7 @@ JsonCpp is a mature project currently in **maintenance mode**. Our primary focus
 
 ## Out of Scope
 
-* **Performance**: We are not aiming to compete with SIMD-accelerated or reflection-based parsers (see [Comparisons](Projects-using-jsoncpp#comparisons) for alternatives).
+* **Performance**: We are not aiming to compete with SIMD-accelerated or reflection-based parsers (see [Comparisons](Projects-Using-JsonCpp#comparisons) for alternatives).
 * **Major Features**: We are generally not accepting requests for new data formats or major API overhauls.
 
 For historical context on previous goals, see the [deprecated roadmap](Roadmap-[Deprecated]).

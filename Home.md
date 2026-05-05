@@ -1,4 +1,4 @@
-# Introduction
+# Home
 
 JSON (JavaScript Object Notation) is a lightweight data-interchange format. It can represent integer, real number, string, an ordered sequence of value, and a collection of name/value pairs.
 
@@ -134,13 +134,13 @@ Comments used to be supported in JSON but where removed for portability (C-like 
 
 Current build instructions are located in the file [`README.md`](https://github.com/open-source-parsers/jsoncpp/blob/master/README.md) in the top-directory of the project.
 
-For other build systems, see [Building](Building).
+For other build systems, see [Building and Testing](Building-and-Testing).
 
 ## What's New?
 
 See the [*release notes*](https://github.com/open-source-parsers/jsoncpp/releases).
 
-Older news can be found in [News](NEWS).
+Older news can be found in [Legacy News (Up to 1.4.0)](Legacy-News-(Up-to-1.4.0)).
 
 ## Related links
 
