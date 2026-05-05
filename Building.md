@@ -1,6 +1,6 @@
-## Building and Testing
+# Building and Testing
 
-### Meson and Ninja
+## Meson and Ninja
 
 Thanks to David Seifert (@SoapGentoo), the maintainers now use [Meson](http://mesonbuild.com/) and [Ninja](https://ninja-build.org/) to build for debugging, as well as for continuous integration (see [`meson.yml`](../blob/master/.github/workflows/meson.yml)). Other systems may work, but minor things like version strings might break.
 
@@ -26,9 +26,9 @@ meson setup --buildtype ${BUILD_TYPE} --default-library ${LIB_TYPE} build-${LIB_
 ninja -v -C build-${LIB_TYPE} test
 ```
 
-### CMake
+## CMake
 
-*(Deprecated, but still functional. The version string may be inaccurate.)*
+> **Deprecated**: Still functional, but the version string may be inaccurate.
 
 [CMake](http://www.cmake.org) is a C++ Makefiles/Solution generator. It is usually available on most Linux systems as a package. On Ubuntu:
 
@@ -43,7 +43,7 @@ When running CMake, a few parameters are required:
 * **Build Directory:** Where the makefiles/solution are generated. Used to store objects, libraries, and executables.
 * **Generator:** Makefiles or Visual Studio solution? 32-bit or 64-bit?
 
-#### Generating via `cmake-gui`
+### Generating via `cmake-gui`
 
 1. Set **"Where is the source code"** to the source directory.
 2. Set **"Where to build the binaries"** to the build directory.
@@ -52,7 +52,7 @@ When running CMake, a few parameters are required:
 5. Click **Configure**, then **Generate**.
 6. The generated solution/makefiles can be found in the binary directory.
 
-#### Generating via Command Line (Unix)
+### Generating via Command Line (Unix)
 
 From the source directory:
 
@@ -74,7 +74,7 @@ For a proper `pkg-config` file, add:
 
 When building the solution file on Visual Studio, it may try to run the tests. If you build a DLL of `jsoncpp`, it must be installed or copied into the output directory containing `jsontestrunner_exe.exe`.
 
-#### Alternative CMake Usage
+### Alternative CMake Usage
 
 See [Issue #455](https://github.com/open-source-parsers/jsoncpp/issues/455#issuecomment-477307969).
 
@@ -91,15 +91,15 @@ Linking is done via:
 target_link_libraries(${PROJECT_NAME} jsoncpp_lib)
 ```
 
-### Package Managers
+## Package Managers
 
 Package manager ports (like Conan and vcpkg) are community-maintained. We do not provide official support or documentation for them. Please refer to their respective repositories and documentation for instructions, and report any issues directly to those communities.
 
-### Bazel
+## Bazel
 
 Instructions for using Bazel can be found in the [Bazel Central Registry](https://registry.bazel.build/modules/jsoncpp).
 
-### macOS
+## macOS
 
 On macOS, the Meson and Ninja instructions above are the most straightforward way to build the libraries.
 

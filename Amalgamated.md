@@ -11,6 +11,7 @@ python3 amalgamate.py
 ```
 
 This will create a `dist` directory containing:
+
 * `jsoncpp.cpp`: The complete source code.
 * `json/json.h`: The complete header file.
 * `json/json-forwards.h`: Forward declarations.
@@ -18,8 +19,9 @@ This will create a `dist` directory containing:
 ## Integration
 
 To use the amalgamated source in your project:
-1.  Copy the `dist` directory contents into your project's source tree.
-2.  Add `jsoncpp.cpp` to your build system's source files.
-3.  Ensure your include paths are set up so that `#include "json/json.h"` works.
+
+1. Copy the `dist` directory contents into your project's source tree.
+2. Add `jsoncpp.cpp` to your build system's source files.
+3. Ensure your include paths are set up so that `#include "json/json.h"` works.
 
 For more information, see the [README](https://github.com/open-source-parsers/jsoncpp#amalgamated-source).

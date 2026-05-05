@@ -42,6 +42,7 @@ If you set the indentation to an empty string (`""`), newlines will also be omit
 ### How can I walk through keys and compare values?
 
 Check out these examples:
+
 * [verify.cpp](https://github.com/BillyDonahue/jsoncpp_issue_762/blob/master/verify.cpp)
 * [Issue #762](https://github.com/open-source-parsers/jsoncpp/issues/762)
 
@@ -58,6 +59,7 @@ See [Issue #236](https://github.com/open-source-parsers/jsoncpp/issues/236).
 ### Where are the API docs?
 
 They are hosted in a separate repository to keep the main repository lightweight:
+
 * **Repository**: [open-source-parsers/jsoncpp-docs](https://github.com/open-source-parsers/jsoncpp-docs)
 * **Web version**: [Doxygen Documentation](http://open-source-parsers.github.io/jsoncpp-docs)
 
